@@ -1,0 +1,27 @@
+Specifikācija mēneša vidēja, zemākā un augstākā temperatūra.
+Problēma: Pēteris grib noskaidrot mēneša vidējo temperatūtu. Visu mēnesi viņš cītīgi pieraksta datus. Mēneša
+beigās viņam rodas doma, ka varētu noskaidrot arī mēneša augstāko un zemāko temperatūru.
+Ievades dati: Lietotājs ievada dienu skaitu=(dienu_skaits) un dienas temperatūru=(dienas_temp)
+Izvades dati: Programma izvada mēneša vidējo temperatūru=(menesa_videja_temp), augstāko temperatūru=(augstaka_temp)
+un zemāko temperatūru=(zemaka_temp).
+Funkcionalitāte:Programma aprēķina mēneša vidējo, augstāko un zemāko temperatūru.
+Programma prasa lietotājam ievadīt dienu skaitu un pēc ievadīšanas atkarīgi no dienu skaita katra dienā ierakstīt tās
+temperatūru.
+Funkcijai menesa_videja_temp ir 2 parametri formātā menesa_videja_temp(dienas_temp,dienu_skaits)
+Parametra skaits ir negatīvs un pozitīvs decimāldaļas skaitlis.
+Izvada kļūdas rakstu ja ir ievadīti simboli.
+Formula prieks menesa_videja_temp ir (dienas_temp)/dienu_skaits 
+augstaka_temp ir max(dienas_temp)
+zemaka_temp ir min(dienas_temp)
+Īstenošana:Likt programmai pateikt kam tā domāta.Izveidot funkciju dienu_skaits kura prasa lietotājam ievadīt dienu
+skaitu un ar "for i in range" palīdzību izveidot funkciju dienas_temp kas liks lietotājam pie katras dienas ievadīt
+temperatūru. Izmantot formulas menesa_videja_temp=(dienas_temp)/dienu_skaits, augstaka_temp=max(dienas_temp) un 
+zemaka_temp=min(dienas_temp) kuras ļaus programmai aprēķināt vidējo, augstāko un zemāko temperatūru. ar 
+except ValueError: palidzību likt programmai parbaudīt iespējamās kļūdas (piemēram, simbolu un burtu ievadi)
+Ievades/izvades paraugs:Šī programma aprēķina mēneša vidējo, zemāko un augstāko temperatūru. 
+Ievadi dienu skaitu mēnesī:
+Ievadi temperatūru dienā 1:
+Mēneša vidējā temperatūra ir 2.00°C.
+Mēneša zemākā temperatūra ir -1.00°C.
+Mēneša augstākā temperatūra ir 5.00°C.
+Papildus prasība: Ievēro koda lasāmību un strukturu.
