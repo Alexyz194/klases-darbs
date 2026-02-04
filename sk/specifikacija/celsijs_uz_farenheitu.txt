@@ -1,0 +1,3 @@
+Izveidot programmu, kura prot pārvērst temperatūru no 
+Celsija skalas uz Fārenheita skalu un otrādi.
+Izveidot šīs programmas specifikāciju.

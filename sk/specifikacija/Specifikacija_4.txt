@@ -1,0 +1,25 @@
+Trijstūra laukuma kalkulators
+1. Problēma:
+
+Izveidojiet vienkāršu lietojumprogrammu, kas aprēķina trijstūra laukumu, izmantojot pamatnes un augstuma vērtības.
+2. Ievades vērtības:
+
+    Pamatne (pozitīvs decimālskaitlis vai vesels skaitlis)
+    Augstums (pozitīvs decimālskaitlis vai vesels skaitlis)
+
+3. Izvade:
+
+    Trijstūra laukums
+
+4. Funkcionalitāte:
+
+    Nolasiet lietotāja ievadīto trijstūra pamatnes un augstuma vērtību.
+    Apstipriniet ievadi, lai nodrošinātu, ka pamatne un augstums ir pozitīvi skaitļi.
+    Aprēķiniet laukumu, izmantojot formulu: laukums = (pamatne × augstums) / 2.
+    Parādiet aprēķināto laukumu.
+
+5. Īstenošana:
+
+    Izmantojiet atbilstošas funkcijas/metodes ievadei, datu validācijai un aprēķināšanai.
+    Nodrošiniet lietotājam skaidrus norādījumus ievades veikšanai un rezultātu apskatīšanai.
+    Apstrādājiet iespējamās kļūdas (piemēram, neciparu ievadi vai negatīvas vērtības).
